@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.0"
+  version: "0.3.0"
 
 package:
   name: conda-spawn
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/conda-spawn/conda_spawn-${{ version }}.tar.gz
-  sha256: 140d45927ae07ea3ab72e07424fda26fcc3d00d26bff1221f7ab00087503ca32
+  sha256: 9eeba1c000614edce9f22f2062c1450b08339d134471fd2815650278e18bc485
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vv
 
